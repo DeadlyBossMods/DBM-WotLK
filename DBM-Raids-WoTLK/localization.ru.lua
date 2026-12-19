@@ -994,7 +994,7 @@ L:SetWarningLocalization{
 }
 
 L:SetTimerLocalization{
-	TimerNextBoss		= "Следующий босс",
+	TimerNextBoss		= "След. босс",
 	TimerEmerge			= "Появление",
 	TimerSubmerge		= "Зарывание"
 }

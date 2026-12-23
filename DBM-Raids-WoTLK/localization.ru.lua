@@ -24,8 +24,8 @@ L:SetMiscLocalization({
 })
 
 L:SetOptionLocalization({
-	WarningGrab		= "Показывать предупреждение о захвате цели",
-	ArchavonEnrage	= "Отсчет времени до $spell:26662"
+	WarningGrab		= "Предупреждение о захвате цели",
+	ArchavonEnrage	= "Таймер до $spell:26662"
 })
 
 --------------------------------
@@ -38,13 +38,13 @@ L:SetGeneralLocalization{
 }
 
 L:SetTimerLocalization{
-	timerMobOvercharge	= "Взрыв в результате перегрузки",
+	timerMobOvercharge	= "Взрыв перегрузки",
 	EmalonEnrage		= "Берсерк Эмалона"
 }
 
 L:SetOptionLocalization{
-	timerMobOvercharge	= "Отсчет времени до моба с $spell:64218 (суммирующийся дебафф)",
-	EmalonEnrage		= "Отсчет времени до $spell:26662"
+	timerMobOvercharge	= "Таймер до взрыва моба с $spell:64218 (стакающийся дебафф)",
+	EmalonEnrage		= "Таймер до $spell:26662"
 }
 
 ---------------------------------
@@ -61,11 +61,11 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	KoralonEnrage		= "Отсчет времени до $spell:26662"
+	KoralonEnrage		= "Таймер до $spell:26662"
 }
 
 L:SetMiscLocalization{
-	Meteor	= "%s применяет заклинание \"Кулаки-метеоры\"!"
+	Meteor	= "%s: \"Кулаки-метеоры\"!"
 }
 
 -------------------------------
@@ -82,7 +82,7 @@ L:SetTimerLocalization{
 }
 
 L:SetMiscLocalization{
-	ToravonEnrage	= "Отсчет времени до Берсерка"
+	ToravonEnrage	= "Таймер до Берсерка"
 }
 
 -------------------
@@ -95,7 +95,7 @@ L:SetGeneralLocalization({
 })
 
 L:SetOptionLocalization({
-	ArachnophobiaTimer	= "Отсчет времени до \"Арахнофобия\" (достижение)"
+	ArachnophobiaTimer	= "Таймер достижения \"Арахнофобия\""
 })
 
 L:SetMiscLocalization({
@@ -115,12 +115,12 @@ L:SetGeneralLocalization({
 
 L:SetWarningLocalization({
 	WarningEmbraceExpire	= "Объятие Вдовы через 5 сек.",
-	WarningEmbraceExpired	= "Объятие Вдовы исчезает"
+	WarningEmbraceExpired	= "Объятие Вдовы спало"
 })
 
 L:SetOptionLocalization({
-	WarningEmbraceExpire	= "Показывать предупреждение, когда $spell:28732 исчезает",
-	WarningEmbraceExpired	= "Показывать предупреждение, когда $spell:28732 закончится"
+	WarningEmbraceExpire	= "Предупреждение о спаде $spell:28732 за 5 сек.",
+	WarningEmbraceExpired	= "Предупреждение о спаде $spell:28732"
 })
 
 L:SetMiscLocalization({
@@ -137,18 +137,18 @@ L:SetGeneralLocalization({
 })
 
 L:SetWarningLocalization({
-	WarningSpidersSoon	= "Паученыши Мексны через 5 сек.",
-	WarningSpidersNow	= "В паутине появляются паучата"
+	WarningSpidersSoon	= "Паучата через 5 сек.",
+	WarningSpidersNow	= "Паучата в паутине"
 })
 
 L:SetTimerLocalization({
-	TimerSpider	= "След. Паученыши Мексны"
+	TimerSpider	= "След. паучата"
 })
 
 L:SetOptionLocalization({
-	WarningSpidersSoon	= "Показывать предупреждение перед следующим призывом Паученышей Мексны",
-	WarningSpidersNow	= "Показывать предупреждение для призыва Паученышей Мексны",
-	TimerSpider			= "Отсчет времени до появления Паученышей Мексны"
+	WarningSpidersSoon	= "Предупреждение о паучатах за 5 сек.",
+	WarningSpidersNow	= "Предупреждение о появлении паучата",
+	TimerSpider			= "Таймер до появления паучат"
 })
 
 L:SetMiscLocalization({
@@ -175,10 +175,10 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	WarningTeleportNow	= "Показывать предупреждение о телепортации",
-	WarningTeleportSoon	= "Показывать предупреждение перед следующей телепортацией",
-	TimerTeleport		= "Отсчет времени до телепортации",
-	TimerTeleportBack	= "Отсчет времени до обратной телепортации"
+	WarningTeleportNow	= "Предупреждение о телепортации",
+	WarningTeleportSoon	= "Предупреждение о телепортации за 10 сек.",
+	TimerTeleport		= "Таймер до телепортации",
+	TimerTeleportBack	= "Таймер до телепортации обратно"
 })
 
 L:SetMiscLocalization({
@@ -206,9 +206,9 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	WarningTeleportNow	= "Показывать предупреждение о телепортации",
-	WarningTeleportSoon	= "Показывать предупреждение перед следующей телепортацией",
-	TimerTeleport		= "Отсчет времени до следующей телепортации"
+	WarningTeleportNow	= "Предупреждение о телепортации",
+	WarningTeleportSoon	= "Заранее предупреждать о телепортации",
+	TimerTeleport		= "Таймер до следующей телепортации"
 })
 
 L:SetMiscLocalization({
@@ -225,13 +225,13 @@ L:SetGeneralLocalization({
 })
 
 L:SetWarningLocalization({
-	WarningHealSoon	= "Можно исцелять через 3 сек.",
+	WarningHealSoon	= "Исцеление через 3 сек.",
 	WarningHealNow	= "Исцеляйте сейчас"
 })
 
 L:SetOptionLocalization({
-	WarningHealSoon		= "Заранее предупреждать перед 3-х секундным окном исцеления",
-	WarningHealNow		= "Показывать предупреждение для 3-х секундного окна исцеления"
+	WarningHealSoon	= "Предупреждение об окне исцеления за 3 сек.",
+	WarningHealNow	= "Предупреждение об окне исцеления (3 сек.)"
 })
 
 -----------------
@@ -247,8 +247,8 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	yell1			= "Лоскутик хочет поиграть!",
-	yell2			= "Кел'Тузад объявил Лоскутика воплощением войны!"
+	yell1		= "Лоскутик хочет поиграть!",
+	yell2		= "Кел'Тузад объявил Лоскутика воплощением войны!"
 })
 
 -----------------
@@ -289,17 +289,17 @@ L:SetMiscLocalization({
 })
 
 L:SetOptionLocalization({
-	WarningChargeChanged	= "Показывать предупреждение, когда Ваша полярность изменена",
-	WarningChargeNotChanged	= "Показывать предупреждение, когда Ваша полярность не изменена",
-	AirowEnabled			= "Показывать стрелки во время изменения полярности",
-	TwoCamp					= "Показывать стрелки (обычная \"2-сторонняя\" стратегия)",
-	ArrowsRightLeft			= "Показывать стрелки влево/вправо для \"4-сторонней\" стратегии (показать стрелку влево, если полярность изменилась, вправо - не изменилась)",
-	ArrowsInverse			= "Обратная \"4-сторонняя\" стратегия (вправо, если полярность изменена, влево - не изменена)"
+	WarningChargeChanged		= "Предупреждение о смене Вашей полярности",
+	WarningChargeNotChanged		= "Предупреждение, если полярность не изменилась",
+	AirowEnabled				= "Стрелки при смене полярности",
+	TwoCamp						= "Стрелки для обычной \"2-сторонней\" стратегии",
+	ArrowsRightLeft				= "Стрелки для \"4-сторонней\" стратегии: влево — полярность сменилась, вправо — нет",
+	ArrowsInverse				= "Обратная \"4-сторонняя\" стратегия: вправо — сменилась, влево — нет"
 })
 
 L:SetWarningLocalization({
-	WarningChargeChanged	= "Полярность изменена на %s",
-	WarningChargeNotChanged	= "Полярность не изменена"
+	WarningChargeChanged	= "Смена полярности на %s",
+	WarningChargeNotChanged	= "Полярность не изменилась"
 })
 
 ----------------------------
@@ -319,11 +319,11 @@ L:SetMiscLocalization({
 })
 
 L:SetOptionLocalization({
-	WarningShieldWallSoon	= "Заранее предупреждать о скором исчезновении $spell:29061"
+	WarningShieldWallSoon	= "Предупреждение о спаде $spell:29061 за 5 сек."
 })
 
 L:SetWarningLocalization({
-	WarningShieldWallSoon	= "Преграда из костей закончится через 5 сек."
+	WarningShieldWallSoon	= "Преграда из костей спадает (5 сек.)"
 })
 
 ----------------------------
@@ -336,12 +336,12 @@ L:SetGeneralLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerWave			= "Отсчет времени до следующей волны",
-	TimerPhase2			= "Отсчет времени до 2-й фазы",
-	WarningWaveSoon		= "Заранее предупреждать о следующей волне",
-	WarningWaveSpawned	= "Показывать предупреждение о появлении волны",
-	WarningRiderDown	= "Показывать предупреждение, когда Неодолимый всадник мертв",
-	WarningKnightDown	= "Показывать предупреждение, когда Безжалостный рыцарь смерти мертв"
+	TimerWave			= "Таймер до следующей волны",
+	TimerPhase2			= "Таймер до 2-й фазы",
+	WarningWaveSoon		= "Предупреждение о волне за 3 сек.",
+	WarningWaveSpawned	= "Предупреждение о появлении волны",
+	WarningRiderDown	= "Предупреждение о смерти Неодолимого всадника",
+	WarningKnightDown	= "Предупреждение о смерти Безжалостного рыцаря смерти"
 })
 
 L:SetTimerLocalization({
@@ -351,7 +351,7 @@ L:SetTimerLocalization({
 
 L:SetWarningLocalization({
 	WarningWaveSoon		= "Волна %d: %s через 3 сек.",
-	WarningWaveSpawned	= "Волна %d: %s призван",
+	WarningWaveSpawned	= "Волна %d: %s",
 	WarningRiderDown	= "Всадник мертв",
 	WarningKnightDown	= "Рыцарь мертв",
 	WarningPhase2		= "2-я фаза"
@@ -373,14 +373,14 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("Horsemen")
 
 L:SetGeneralLocalization({
-	name = "Четыре Всадника"
+	name = "Четыре всадника"
 })
 
 L:SetOptionLocalization({
-	WarningMarkSoon				= "Заранее предупреждать перед следующими Метками",
-	WarningMarkNow				= "Показывать предупреждение для Меток",
-	SpecialWarningMarkOnPlayer	= "Показывать спецпредупреждение, когда на Вас более 4-х знаков",
-	timerMark					= "Отсчёт времени до следующей Метки Всадника (со счётчиком)"
+	WarningMarkSoon				= "Предупреждение о Метке за 3 сек.",
+	WarningMarkNow				= "Предупреждение о Метке",
+	SpecialWarningMarkOnPlayer	= "Спецпредупреждение при 4+ Метках на Вас",
+	timerMark					= "Таймер до следующей Метки (со счётчиком)"
 })
 
 L:SetTimerLocalization({
@@ -410,11 +410,11 @@ L:SetGeneralLocalization({
 })
 
 L:SetOptionLocalization({
-	WarningAirPhaseSoon	= "Заранее предупреждать о приближении Воздушной фазы",
-	WarningAirPhaseNow	= "Показывать предупреждение о Воздушной фазе",
-	WarningLanded		= "Показывать предупреждение о Наземной фазе",
-	TimerAir			= "Отсчет времени до следующей Воздушной фазы",
-	TimerLanding		= "Отсчет времени до следующего приземления"
+	WarningAirPhaseSoon	= "Предупреждение о воздушной фазе за 10 сек.",
+	WarningAirPhaseNow	= "Предупреждение о воздушной фазе",
+	WarningLanded		= "Предупреждение о приземлении",
+	TimerAir			= "Таймер до воздушной фазы",
+	TimerLanding		= "Таймер до приземления"
 })
 
 L:SetMiscLocalization({
@@ -443,9 +443,9 @@ L:SetGeneralLocalization({
 })
 
 L:SetOptionLocalization({
-	TimerPhase2			= "Отсчет времени до 2-й фазы",
-	specwarnP2Soon		= "Показывать спецпредупреждение за 10 секунд до вступления Кел'Тузада в бой",
-	warnAddsSoon		= "Заранее предупреждать о Стражах Ледяной Короны"
+	TimerPhase2		= "Таймер до 2-й фазы",
+	specwarnP2Soon	= "Спецпредупреждение за 10 сек. до вступления Кел'Тузада в бой",
+	warnAddsSoon	= "Заранее предупреждать о Стражах Ледяной Короны"
 })
 
 L:SetMiscLocalization({
@@ -510,22 +510,22 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	TimerTenebron	= "Прибытие Тенеброна",
-	TimerShadron	= "Прибытие Шадрона",
-	TimerVesperon	= "Прибытие Весперона"
+	TimerTenebron	= "Тенеброн",
+	TimerShadron	= "Шадрон",
+	TimerVesperon	= "Весперон"
 })
 
 L:SetOptionLocalization({
-	TimerTenebron			= "Отсчет времени до прибытия Тенеброна",
-	TimerShadron			= "Отсчет времени до прибытия Шадрона",
-	TimerVesperon			= "Отсчет времени до прибытия Весперона",
-	WarningFireWall			= "Показывать спецпредупреждение для Огненной стены",
-	WarningTenebron			= "Показывать предупреждение о прибытии Тенеброна",
-	WarningShadron			= "Показывать предупреждение о прибытии Шадрона",
-	WarningVesperon			= "Показывать предупреждение о прибытии Весперона",
-	WarningTenebronPortal	= "Показывать спецпредупреждение для порталов Тенеброна",
-	WarningShadronPortal	= "Показывать спецпредупреждение для порталов Шадрона",
-	WarningVesperonPortal	= "Показывать спецпредупреждение для порталов Весперона"
+	TimerTenebron			= "Таймер до прибытия Тенеброна",
+	TimerShadron			= "Таймер до прибытия Шадрона",
+	TimerVesperon			= "Таймер до прибытия Весперона",
+	WarningFireWall			= "Спецпредупреждение об Огненной стене",
+	WarningTenebron			= "Предупреждение о прибытии Тенеброна",
+	WarningShadron			= "Предупреждение о прибытии Шадрона",
+	WarningVesperon			= "Предупреждение о прибытии Весперона",
+	WarningTenebronPortal	= "Спецпредупреждение о порталах Тенеброна",
+	WarningShadronPortal	= "Спецпредупреждение о порталах Шадрона",
+	WarningVesperonPortal	= "Спецпредупреждение о порталах Весперона"
 })
 
 L:SetMiscLocalization({
@@ -572,17 +572,17 @@ L:SetMiscLocalization{
 }
 
 L:SetWarningLocalization{
-	PursueWarn				= "Преследуется >%s<",
+	PursueWarn				= "Преследует >%s<",
 	warnNextPursueSoon		= "Смена цели через 5 сек.",
-	SpecialPursueWarnYou	= "Вас преследуют - бегите",
-	warnWardofLife			= "Призыв Защитника жизни"
+	SpecialPursueWarnYou	= "Вас преследуют — бегите!",
+	warnWardofLife			= "Призыв: Защитник жизни"
 }
 
 L:SetOptionLocalization{
-	SpecialPursueWarnYou	= "Показывать спецпредупреждение, когда на Вас $spell:62374",
-	PursueWarn				= "Показывать предупреждение, когда на целях $spell:62374",
-	warnNextPursueSoon		= "Заранее предупреждать о следующем $spell:62374",
-	warnWardofLife			= "Показывать спецпредупреждение для призыва Защитника жизни"
+	SpecialPursueWarnYou	= "Спецпредупреждение, когда $spell:62374 на Вас",
+	PursueWarn				= "Предупреждение о целях $spell:62374",
+	warnNextPursueSoon		= "Предупреждение о следующем $spell:62374 за 5 сек.",
+	warnWardofLife			= "Спецпредупреждение о призыве Защитника жизни"
 }
 
 --------------------------------
@@ -608,8 +608,8 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	warnTurretsReadySoon		= "Гарпунные пушки будут собраны через 20 сек.",
-	warnTurretsReady			= "Гарпунные пушки собраны"
+	warnTurretsReadySoon	= "Гарпунные пушки через 20 сек.",
+	warnTurretsReady		= "Гарпунные пушки готовы"
 }
 
 L:SetTimerLocalization{
@@ -617,17 +617,17 @@ L:SetTimerLocalization{
 	timerTurret2	= "Гарпунная пушка 2",
 	timerTurret3	= "Гарпунная пушка 3",
 	timerTurret4	= "Гарпунная пушка 4",
-	timerGrounded	= "на земле"
+	timerGrounded	= "Наземная фаза"
 }
 
 L:SetOptionLocalization{
-	warnTurretsReadySoon		= "Заранее предупреждать о пушках",
-	warnTurretsReady			= "Показывать предупреждение для пушек",
-	timerTurret1				= "Отсчет времени до появления 1-й пушки",
-	timerTurret2				= "Отсчет времени до появления 2-й пушки",
-	timerTurret3				= "Отсчет времени до появления 3-й пушки (25 чел. Классика или Актуал)",
-	timerTurret4				= "Отсчет времени до появления 4-й пушки (25 чел. Классика или Актуал)",
-	timerGrounded			    = "Отсчет времени до продолжительности наземной фазы"
+	warnTurretsReadySoon	= "Предупреждение о готовности пушек за 20 сек.",
+	warnTurretsReady		= "Предупреждение о готовности пушек",
+	timerTurret1			= "Таймер до 1-й пушки",
+	timerTurret2			= "Таймер до 2-й пушки",
+	timerTurret3			= "Таймер до 3-й пушки (25 чел.)",
+	timerTurret4			= "Таймер до 4-й пушки (25 чел.)",
+	timerGrounded			= "Таймер длительности наземной фазы"
 }
 
 L:SetMiscLocalization{
@@ -656,7 +656,7 @@ L:SetGeneralLocalization{
 }
 
 L:SetOptionLocalization{
-	AlwaysWarnOnOverload		= "Всегда предупреждать о $spell:63481<br/>(в противном случае, только когда босс в цели)"
+	AlwaysWarnOnOverload		= "Всегда предупреждать о $spell:63481<br/>(иначе — только когда босс в цели)"
 }
 
 L:SetMiscLocalization{
@@ -675,25 +675,25 @@ L:SetGeneralLocalization{
 }
 
 L:SetTimerLocalization{
-	NextCollapsingStar		= "Следующая Вспыхивающая звезда",
-	TimerCombatStart		= "Битва начнется через"
+	NextCollapsingStar		= "След. звезда",
+	TimerCombatStart		= "Начало боя"
 }
 
 L:SetWarningLocalization{
 	WarnPhase2Soon			= "Скоро 2-я фаза",
-	warnStarLow				= "У Вспыхивающей звезды мало здоровья"
+	warnStarLow				= "Звезда: мало здоровья"
 }
 
 L:SetOptionLocalization{
-	WarningPhasePunch		= "Показывать предупреждение, когда на целях $spell:64412",
-	NextCollapsingStar		= "Отсчет времени до появления Вспыхивающей звезды",
-	TimerCombatStart		= "Отсчет времени до начала боя",
-	WarnPhase2Soon			= "Заранее предупреждать о 2-й фазе (на ~23%)",
-	warnStarLow				= "Показывать спецпредупреждение, когда у Вспыхивающей звезды мало здоровья (на ~25%)"
+	WarningPhasePunch		= "Предупреждение о целях $spell:64412",
+	NextCollapsingStar		= "Таймер до появления Вспыхивающей звезды",
+	TimerCombatStart		= "Таймер до начала боя",
+	WarnPhase2Soon			= "Заранее предупреждать о 2-й фазе (~23%)",
+	warnStarLow				= "Спецпредупреждение: у Вспыхивающей звезды мало здоровья (~25%)"
 }
 
 L:SetMiscLocalization{
-	HealthInfo				= "Исцеление для звезды",
+	HealthInfo				= "Здоровье звезды",
 	YellPull				= "Ваши действия нелогичны. Все возможные исходы этой схватки просчитаны. Пантеон получит сообщение от Наблюдателя в любом случае.",
 	YellKill				= "Я видел миры, охваченные пламенем Творцов. Их жители гибли, не успев издать ни звука. Я был свидетелем того, как галактики рождались и умирали в мгновение ока. И все время я оставался холодным... и безразличным. Я. Не чувствовал. Ничего. Триллионы загубленных судеб. Неужели все они были подобны вам? Неужели все они так же любили жизнь?",
 	Emote_CollapsingStar	= "%s призывает вспыхивающие звезды!",
@@ -711,15 +711,15 @@ L:SetGeneralLocalization{
 }
 
 L:SetTimerLocalization{
-	timerLeftArm		= "Возрождение левой руки",
-	timerRightArm		= "Возрождение правой руки",
+	timerLeftArm		= "Восст. левой руки",
+	timerRightArm		= "Восст. правой руки",
 	achievementDisarmed	= "Обезоружен"
 }
 
 L:SetOptionLocalization{
-	timerLeftArm			= "Отсчет времени до Возрождения левой руки",
-	timerRightArm			= "Отсчет времени до Возрождения правой руки",
-	achievementDisarmed		= "Отсчет времени для достижения \"Обезоружен\""
+	timerLeftArm			= "Таймер до возрождения левой руки",
+	timerRightArm			= "Таймер до возрождения правой руки",
+	achievementDisarmed		= "Таймер для достижения \"Обезоружен\""
 }
 
 L:SetMiscLocalization{
@@ -750,14 +750,14 @@ L:SetTimerLocalization{
 }
 
 L:SetWarningLocalization{
-	WarnCatDied		= "Дикий эащитник погибает (осталось %d жизней)",
-	WarnCatDiedOne	= "Дикий эащитник погибает (осталась 1 жизнь)"
+	WarnCatDied		= "Дикий защитник погиб (%d жизней)",
+	WarnCatDiedOne	= "Дикий защитник погиб (1 жизнь)"
 }
 
 L:SetOptionLocalization{
-	WarnCatDied		= "Показывать предупреждение, когда Дикий защитник погибает",
-	WarnCatDiedOne	= "Показывать предупреждение, когда у Дикого защитника остается 1 жизнь",
-	timerDefender	= "Отсчет времени до возрождения Дикого защитника"
+	WarnCatDied		= "Предупреждение о смерти Дикого защитника",
+	WarnCatDiedOne	= "Предупреждение, когда у Дикого защитника 1 жизнь",
+	timerDefender	= "Таймер до возрождения Дикого защитника"
 }
 
 -------------
@@ -774,7 +774,7 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	TimerHardmode	= "Показывать таймер для сложного режима"
+	TimerHardmode	= "Таймер до разрушения тайника (слож. режим)"
 }
 
 L:SetMiscLocalization{
@@ -796,7 +796,7 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	TimerHardmode	= "Отсчет времени до сложного режима",
+	TimerHardmode	= "Таймер сложного режима",
 }
 
 L:SetMiscLocalization{
@@ -823,7 +823,7 @@ L:SetMiscLocalization{
 }
 
 L:SetWarningLocalization{
-	WarnSimulKill	= "Первый адд погиб - воскрешение через ~12 сек."
+	WarnSimulKill	= "Адд погиб — воскрешение через ~12 сек."
 }
 
 L:SetTimerLocalization{
@@ -831,8 +831,8 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	WarnSimulKill	= "Показывать предупреждение, когда первый адд погибает",
-	TimerSimulKill	= "Отсчет времени до воскрешения аддов"
+	WarnSimulKill	= "Предупреждение о смерти первого адда",
+	TimerSimulKill	= "Таймер до воскрешения аддов"
 }
 
 ----------------------
@@ -859,19 +859,19 @@ L:SetWarningLocalization{
 }
 
 L:SetTimerLocalization{
-	TimerHardmode	= "Сложный режим - Самоуничтожение",
+	TimerHardmode	= "Самоуничтожение",
 	TimeToPhase2	= "2-я фаза",
 	TimeToPhase3	= "3-я фаза",
 	TimeToPhase4	= "4-я фаза"
 }
 
 L:SetOptionLocalization{
-	TimeToPhase2			= "Отсчет времени до 2-й фазы",
-	TimeToPhase3			= "Отсчет времени до 3-й фазы",
-	TimeToPhase4			= "Отсчет времени до 4-й фазы",
-	MagneticCore			= "Показывать предупреждение о тех, кто подобрал Магнитное ядро",
-	WarnBombSpawn			= "Показывать предупреждение о Бомботах",
-	TimerHardmode			= "Отсчет времени до сложного режима"
+	TimeToPhase2	= "Таймер до 2-й фазы",
+	TimeToPhase3	= "Таймер до 3-й фазы",
+	TimeToPhase4	= "Таймер до 4-й фазы",
+	MagneticCore	= "Предупреждение о подобравших Магнитное ядро",
+	WarnBombSpawn	= "Предупреждение о Бомботах",
+	TimerHardmode	= "Таймер до самоуничтожения (слож. режим)"
 }
 
 L:SetMiscLocalization{
@@ -895,16 +895,16 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	specWarnAnimus 	= "Саронитовый анимус - переключитесь"
+	specWarnAnimus 	= "Анимус — переключитесь"
 }
 
 L:SetTimerLocalization{
-	hardmodeSpawn = "Появление Саронитового анимуса"
+	hardmodeSpawn = "Саронитовый анимус"
 }
 
 L:SetOptionLocalization{
-	specWarnAnimus 	= "Показывать спецпредупреждение для переключения целей на Саронитового анимуса",
-	hardmodeSpawn	= "Отсчет времени до появления Саронитового анимуса (сложный режим)"
+	specWarnAnimus	= "Спецпредупреждение о смене цели на Саронитового анимуса",
+	hardmodeSpawn	= "Таймер до появления Саронитового анимуса (слож. режим)"
 }
 
 L:SetMiscLocalization{
@@ -921,11 +921,11 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	WarningGuardianSpawned 			= "Появился Страж %d",
-	WarningCrusherTentacleSpawned	= "Появилось Тяжелое щупальце",
-	WarningSanity 					= "Осталось %d Здравомыслия",
-	SpecWarnSanity 					= "Осталось %d Здравомыслия",
-	SpecWarnMadnessOutNow			= "Доведение до помешательства заканчивается - выбегайте",
+	WarningGuardianSpawned			= "Страж %d появился",
+	WarningCrusherTentacleSpawned	= "Тяжелое щупальце",
+	WarningSanity					= "Здравомыслие: %d",
+	SpecWarnSanity					= "Здравомыслие: %d",
+	SpecWarnMadnessOutNow			= "Помешательство кончается — выбегайте!",
 	WarnBrainPortalSoon				= "Портал Разума через 10 сек.",
 	specWarnBrainPortalSoon			= "Скоро Портал Разума"
 }
@@ -935,14 +935,14 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	WarningGuardianSpawned			= "Показывать предупреждение о появлении Стража",
-	WarningCrusherTentacleSpawned	= "Показывать предупреждение о появлении Тяжелого щупальца",
-	WarningSanity					= "Показывать предупреждение, когда у Вас мало $spell:63050",
-	SpecWarnSanity					= "Показывать спецпредупреждение, когда у Вас очень мало $spell:63050",
-	WarnBrainPortalSoon				= "Заранее предупреждать о Портале Разума",
-	SpecWarnMadnessOutNow			= "Показывать спецпредупреждение незадолго до окончания $spell:64059",
-	specWarnBrainPortalSoon			= "Показывать спецпредупреждение о следующем Портале Разума",
-	NextPortal						= "Отсчет времени до следующего Портала Разума"
+	WarningGuardianSpawned			= "Предупреждение о появлении Стража",
+	WarningCrusherTentacleSpawned	= "Предупреждение о появлении Тяжелого щупальца",
+	WarningSanity					= "Предупреждение о низком $spell:63050",
+	SpecWarnSanity					= "Спецпредупреждение об очень низком $spell:63050",
+	WarnBrainPortalSoon				= "Предупреждение о Портале Разума за 10 сек.",
+	SpecWarnMadnessOutNow			= "Спецпредупреждение перед концом $spell:64059",
+	specWarnBrainPortalSoon			= "Спецпредупреждение о следующем Портале Разума",
+	NextPortal						= "Таймер до следующего Портала Разума"
 }
 
 L:SetMiscLocalization{
@@ -961,17 +961,17 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	WarnWhelpsSoon		= "Скоро дракончики Ониксии"
+	WarnWhelpsSoon		= "Скоро дракончики"
 }
 
 L:SetTimerLocalization{
-	TimerWhelps	= "Дракончики Ониксии"
+	TimerWhelps	= "Дракончики"
 }
 
 L:SetOptionLocalization{
-	TimerWhelps				= "Отсчет времени до появления дракончиков Ониксии",
-	WarnWhelpsSoon			= "Заранее предупреждать о дракончиках Ониксии",
-	SoundWTF3				= "Воспроизводить забавное озвучивание легендарного классического рейда на Ониксию (англ.)"
+	TimerWhelps		= "Таймер до появления дракончиков",
+	WarnWhelpsSoon	= "Заранее предупреждать о дракончиках",
+	SoundWTF3		= "Забавная озвучка старого рейда на Ониксию (англ.)"
 }
 
 L:SetMiscLocalization{
@@ -990,7 +990,7 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	WarningSnobold		= "Снобольд-вассал появился на >%s<"
+	WarningSnobold		= "Снобольд на >%s<"
 }
 
 L:SetTimerLocalization{
@@ -1000,12 +1000,12 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	WarningSnobold				= "Показывать педупреждение о призыве Снобольда-вассала",
-	ClearIconsOnIceHowl			= "Очистить все иконки перед Топотом",
-	TimerNextBoss				= "Отсчет времени до появления следующего противника",
-	TimerEmerge					= "Отсчет времени до появления",
-	TimerSubmerge				= "Отсчет времени до зарывания",
-	IcehowlArrow				= "Показывать стрелку, когда Ледяной Рев готовится сделать рывок на цель рядом с Вами"
+	WarningSnobold		= "Предупреждение о появлении Снобольда-вассала",
+	ClearIconsOnIceHowl	= "Снимать все метки перед Топотом",
+	TimerNextBoss		= "Таймер до следующего противника",
+	TimerEmerge			= "Таймер до появления",
+	TimerSubmerge		= "Таймер до зарывания",
+	IcehowlArrow		= "Стрелка, когда Ледяной Рев рвётся к цели рядом с Вами"
 }
 
 L:SetMiscLocalization{
@@ -1029,12 +1029,12 @@ L:SetGeneralLocalization{
 }
 
 L:SetOptionLocalization{
-	IncinerateShieldFrame		= "Показывать здоровье босса с индикатором здоровья для $spell:66237"
+	IncinerateShieldFrame		= "Инфофрейм здоровья босса для $spell:66237"
 }
 
 L:SetMiscLocalization{
 	IncinerateTarget	= "Испепеление плоти: %s",
-	FirstPull	= "Сейчас великий чернокнижник Вилфред Непопамс призовет вашего нового противника. Готовьтесь к бою!"
+	FirstPull			= "Сейчас великий чернокнижник Вилфред Непопамс призовет вашего нового противника. Готовьтесь к бою!"
 }
 
 -------------------------
@@ -1061,35 +1061,32 @@ L:SetGeneralLocalization{
 }
 
 L:SetTimerLocalization{
-	TimerSpecialSpell	= "След. Спецспособность"
+	TimerSpecialSpell	= "След. спецспособность"
 }
 
 L:SetWarningLocalization{
-	WarnSpecialSpellSoon		= "Скоро спецспособность",
-	SpecWarnSpecial				= "Изменение цвета",
-	SpecWarnSwitchTarget		= "Смена цели",
-	SpecWarnKickNow				= "Прерывание",
-	WarningTouchDebuff			= "Отрицательный эффект на >%s<",
-	WarningPoweroftheTwins2		= "Сила близнецов - больше исцеления на >%s<",
+	WarnSpecialSpellSoon	= "Скоро спецспособность",
+	SpecWarnSpecial			= "Смена цвета",
+	SpecWarnSwitchTarget	= "Смените цель",
+	SpecWarnKickNow			= "Прервите заклинание",
+	WarningTouchDebuff		= "Дебафф на >%s<",
+	WarningPoweroftheTwins2	= "Сила близнецов: +исцеление на >%s<"
 }
 
 L:SetMiscLocalization{
 	Fjola		= "Фьола Погибель Света",
-	Eydis		= "Эйдис Погибель Тьмы"
+	Eydis		= "Эйдис Погибель Тьмы",
+	Special		= "Спецспособность"
 }
 
 L:SetOptionLocalization{
-	TimerSpecialSpell			= "Отсчет времени до перезарядки спецспособности",
-	WarnSpecialSpellSoon		= "Заранее предупреждать о следующей спецспособности",
-	SpecWarnSpecial				= "Показывать спецпредупреждение для изменения цветов",
-	SpecWarnSwitchTarget		= "Показывать спецпредупреждение для других, когда босс произносит заклинание",
-	SpecWarnKickNow				= "Показывать спецпредупреждение, когда Вы должны прервать заклинание",
-	SpecialWarnOnDebuff			= "Показывать спецпредупреждение, когда отрицательный эффект",
-	WarningPoweroftheTwins2		= "Показывать предупреждение, когда на целях $spell:65916"
-}
-
-L:SetMiscLocalization{
-	Special		= "Спецспособность"
+	TimerSpecialSpell		= "Таймер до перезарядки спецспособности",
+	WarnSpecialSpellSoon	= "Заранее предупреждать о спецспособности",
+	SpecWarnSpecial			= "Спецпредупреждение о смене цвета",
+	SpecWarnSwitchTarget	= "Спецпредупреждение о смене цели (каст босса)",
+	SpecWarnKickNow			= "Спецпредупреждение, когда нужно прервать заклинание",
+	SpecialWarnOnDebuff		= "Спецпредупреждение о дебаффе на Вас",
+	WarningPoweroftheTwins2	= "Предупреждение о целях $spell:65916"
 }
 
 -----------------
@@ -1102,9 +1099,9 @@ L:SetGeneralLocalization{
 }
 
 L:SetTimerLocalization{
-	TimerEmerge				= "Появление через",
-	TimerSubmerge			= "Зарывание через",
-	timerAdds				= "Новые адды"
+	TimerEmerge		= "Появление",
+	TimerSubmerge	= "Зарывание",
+	timerAdds		= "Новые адды"
 }
 
 L:SetWarningLocalization{
@@ -1117,23 +1114,23 @@ L:SetWarningLocalization{
 }
 
 L:SetOptionLocalization{
-	WarnEmerge				= "Показывать предупреждение о появлении",
-	WarnEmergeSoon			= "Заранее предупреждать о появлении",
-	WarnSubmerge			= "Показывать предупреждение о закапывании",
-	WarnSubmergeSoon		= "Заранее предупреждать о закапывании",
-	specWarnSubmergeSoon	= "Показывать спецпредупреждение о скором закапывании",
-	warnAdds				= "Показывать предупреждение о призыве аддов",
-	timerAdds				= "Отсчет времени до призыва аддов",
-	TimerEmerge				= "Отсчет времени до появления",
-	TimerSubmerge			= "Отсчет времени до закапывания"
+	WarnEmerge				= "Предупреждение о появлении",
+	WarnEmergeSoon			= "Предупреждение о появлении за 10 сек.",
+	WarnSubmerge			= "Предупреждение о закапывании",
+	WarnSubmergeSoon		= "Предупреждение о закапывании за 10 сек.",
+	specWarnSubmergeSoon	= "Спецпредупреждение о закапывании за 10 сек.",
+	warnAdds				= "Предупреждение о призыве аддов",
+	timerAdds				= "Таймер до призыва аддов",
+	TimerEmerge				= "Таймер до появления",
+	TimerSubmerge			= "Таймер до закапывания"
 }
 
 L:SetMiscLocalization{
 	Emerge				= "вылезает на поверхность!",
 	Burrow				= "зарывается в землю!",
-	PcoldIconSet		= "Метка холода {rt%d} установлена на: %s",
-	PcoldIconRemoved	= "Метка холода снята с: %s",
-	EmAndSub			= "Появление и Зарывание"
+	PcoldIconSet		= "Метка холода: {rt%d} на %s",
+	PcoldIconRemoved	= "Метка холода снята с %s",
+	EmAndSub			= "Появление и зарывание"
 }
 
 ----------------------
@@ -1159,14 +1156,14 @@ L:SetTimerLocalization{
 }
 
 L:SetWarningLocalization{
-	WarnReanimating				= "Адд воскрешается",
-	WarnAddsSoon				= "Скоро призыв аддов"
+	WarnReanimating		= "Адд воскрешается",
+	WarnAddsSoon		= "Скоро адды"
 }
 
 L:SetOptionLocalization{
-	WarnAddsSoon				= "Заранее предупреждать о призыве аддов",
-	WarnReanimating				= "Показывать предупреждение при воскрешении аддов",
-	TimerAdds					= "Отсчет времени до призыва аддов"
+	WarnAddsSoon		= "Заранее предупреждать о призыве аддов",
+	WarnReanimating		= "Предупреждение о воскрешении аддов",
+	TimerAdds			= "Таймер до призыва аддов"
 }
 
 L:SetMiscLocalization{
@@ -1184,12 +1181,12 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	WarnAddsSoon	= "Скоро новые адды"
+	WarnAddsSoon	= "Скоро адды"
 }
 
 L:SetOptionLocalization{
-	WarnAddsSoon		= "Заранее предупреждать о призыве аддов",
-	TimerAdds			= "Отсчет времени до новых аддов"
+	WarnAddsSoon	= "Заранее предупреждать о призыве аддов",
+	TimerAdds		= "Таймер до новых аддов"
 }
 
 L:SetTimerLocalization{
@@ -1217,7 +1214,7 @@ L:SetGeneralLocalization{
 }
 
 L:SetOptionLocalization{
-	RunePowerFrame			= "Показывать здоровье босса + индикатор для $spell:72371"
+	RunePowerFrame			= "Инфофрейм здоровья босса + шкала $spell:72371"
 }
 
 L:SetMiscLocalization{
@@ -1235,7 +1232,7 @@ L:SetGeneralLocalization{
 }
 
 L:SetMiscLocalization{
-	SporeSet	= "Метка Газообразных спор {rt%d} установлена на: %s"
+	SporeSet	= "Газообразные споры: {rt%d} на %s"
 }
 
 ---------------
@@ -1249,12 +1246,12 @@ L:SetGeneralLocalization{
 
 L:SetWarningLocalization{
 	WarnOozeSpawn				= "Малый слизнюк",
-	SpecWarnLittleOoze			= "Малый слизнюк атакует Вас - бегите"
+	SpecWarnLittleOoze			= "Малый слизнюк атакует Вас — бегите"
 }
 
 L:SetOptionLocalization{
-	WarnOozeSpawn				= "Показывать предупреждение при появлении Малого слизнюка",
-	SpecWarnLittleOoze			= "Показывать спецпредупреждение, когда Вас атакует Малый слизнюк",
+	WarnOozeSpawn		= "Предупреждение о появлении Малого слизнюка",
+	SpecWarnLittleOoze	= "Спецпредупреждение, когда Вас атакует Малый слизнюк"
 }
 
 L:SetMiscLocalization{
@@ -1281,7 +1278,7 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	WarnTargetSwitch		= "Смените цель на: %s",
+	WarnTargetSwitch		= "Смените цель: %s",
 	WarnTargetSwitchSoon	= "Скоро смена цели"
 }
 
@@ -1290,10 +1287,10 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	WarnTargetSwitch		= "Показывать предупреждение о смене цели",-- Предупреждать, когда нужно нанести урон другому принцу
-	WarnTargetSwitchSoon	= "Заранее предупреждать о смене цели",-- Каждые ~47 секунд вы должны дпсить другого принца
-	TimerTargetSwitch		= "Отсчет времени до смены цели",
-	ActivePrinceIcon		= "Устанавливать метку на наполненного силой Принца (череп)",
+	WarnTargetSwitch		= "Предупреждение о смене цели",
+	WarnTargetSwitchSoon	= "Заранее предупреждать о смене цели",
+	TimerTargetSwitch		= "Таймер до смены цели",
+	ActivePrinceIcon		= "Метка (череп) на усиленном Принце"
 }
 
 L:SetMiscLocalization{
@@ -1338,16 +1335,16 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization{
-	SetIconOnBlazingSkeleton	= "Устанавливать метку на Исторгающего пламя скелета (череп)",
-	WarnPortalOpen				= "Показывать предупреждение об открытии порталов",
-	TimerPortalsOpen			= "Отсчет времени до открытия порталов кошмаров",
-	TimerPortalsClose			= "Отсчет времени до закрытия порталов кошмаров",
-	TimerBlazingSkeleton		= "Отсчет времени до Исторгающего пламя скелета",
-	TimerAbom					= "Отсчет времени до следующего Прожорливого поганища (экспериментально)"
+	SetIconOnBlazingSkeleton	= "Метка (череп) на Исторгающем пламя скелете",
+	WarnPortalOpen				= "Предупреждение об открытии порталов",
+	TimerPortalsOpen			= "Таймер до открытия порталов кошмаров",
+	TimerPortalsClose			= "Таймер до закрытия порталов кошмаров",
+	TimerBlazingSkeleton		= "Таймер до Исторгающего пламя скелета",
+	TimerAbom					= "Таймер до следующего Прожорливого поганища (экспериментально)"
 }
 
 L:SetMiscLocalization{
-	YellPortals		= "Я открыла портал в Изумрудный Сон. Там вы найдете спасение, герои...",
+	YellPortals					= "Я открыла портал в Изумрудный Сон. Там вы найдете спасение, герои...",
 	BlazingSkeleton				= "Исторгающий пламя скелет",
 	GluttonousAbomination		= "Прожорливое поганище"
 }
@@ -1363,20 +1360,20 @@ L:SetGeneralLocalization{
 
 L:SetWarningLocalization{
 	WarnAirphase			= "Воздушная фаза",
-	WarnGroundphaseSoon		= "Синдрагоса скоро приземлится"
+	WarnGroundphaseSoon		= "Скоро приземление"
 }
 
 L:SetTimerLocalization{
-	TimerNextAirphase		= "След. Воздушная фаза",
-	TimerNextGroundphase	= "След. Наземная фаза",
-	AchievementMystic		= "Время для устранения Таинственной энергии"
+	TimerNextAirphase		= "След. воздушная фаза",
+	TimerNextGroundphase	= "След. наземная фаза",
+	AchievementMystic		= "Сброс Таинственной энергии"
 }
 
 L:SetOptionLocalization{
-	WarnAirphase			= "Показывать предупреждение о воздушной фазе",
-	WarnGroundphaseSoon		= "Заранее предупреждать о наземной фазе",
-	TimerNextAirphase		= "Отсчет времени до следующей воздушной фазы",
-	TimerNextGroundphase	= "Отсчет времени до следующей наземной фазы",
+	WarnAirphase			= "Предупреждение о воздушной фазе",
+	WarnGroundphaseSoon		= "Заранее предупреждать о приземлении",
+	TimerNextAirphase		= "Таймер до следующей воздушной фазы",
+	TimerNextGroundphase	= "Таймер до следующей наземной фазы",
 	ClearIconsOnAir			= "Снимать все метки перед воздушной фазой"
 }
 
@@ -1397,26 +1394,26 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	ValkyrWarning			= ">%s< был схвачен!",
-	SpecWarnYouAreValkd		= "Вас схватили",
-	WarnNecroticPlagueJump	= "Мертвящая чума перепрыгнула на >%s<",
-	SpecWarnValkyrLow		= "У Валь'киры меньше 55%"
+	ValkyrWarning				= ">%s< схвачен!",
+	SpecWarnYouAreValkd			= "Вас схватили!",
+	WarnNecroticPlagueJump		= "Мертвящая чума перешла на >%s<",
+	SpecWarnValkyrLow			= "У Валь'киры <55%% здоровья"
 }
 
 L:SetTimerLocalization{
-	TimerRoleplay		= "Ролевая игра",
-	PhaseTransition		= "Переходная фаза",
-	TimerNecroticPlagueCleanse = "Очищение Мертвящей чумы"
+	TimerRoleplay				= "Ролевая игра",
+	PhaseTransition				= "Переходная фаза",
+	TimerNecroticPlagueCleanse	= "Очищение чумы"
 }
 
 L:SetOptionLocalization{
-	TimerRoleplay			= "Отсчет времени для ролевой игры",
-	WarnNecroticPlagueJump	= "Показывать предупреждение, когда $spell:70337 переходит на другую цель",
-	TimerNecroticPlagueCleanse	= "Отсчет времени до очищения Мертвящей чумы до первого тика",
-	PhaseTransition			= "Отсчет времени для переходной фазы",
-	ValkyrWarning			= "Показывать предупреждение, когда Валь'киры хватают цель",
-	SpecWarnYouAreValkd		= "Показывать спецпредупреждение, когда Валь'кира схватила Вас",
-	SpecWarnValkyrLow		= "Показывать спецпредупреждение, когда у Валь'киры меньше 55% здоровья"
+	TimerRoleplay				= "Таймер ролевой игры",
+	WarnNecroticPlagueJump		= "Предупреждение о переходе $spell:70337 на новую цель",
+	TimerNecroticPlagueCleanse	= "Таймер до очищения Мертвящей чумы (до первого тика)",
+	PhaseTransition				= "Таймер переходной фазы",
+	ValkyrWarning				= "Предупреждение о захвате цели Валь'кирой",
+	SpecWarnYouAreValkd			= "Спецпредупреждение, когда Валь'кира схватила Вас",
+	SpecWarnValkyrLow			= "Спецпредупреждение: у Валь'киры <55% здоровья"
 }
 
 L:SetMiscLocalization{
@@ -1434,15 +1431,15 @@ L:SetGeneralLocalization{
 }
 
 L:SetWarningLocalization{
-	SpecWarnTrapL		= "Ловушка активирована! - Заклятый страж освобожден",
-	SpecWarnTrapP		= "Ловушка активирована! - приближаются Мстительные свежеватели",
-	SpecWarnGosaEvent	= "Приближаются защитники Синдрагосы!"
+	SpecWarnTrapL		= "Ловушка: Заклятый страж освобожден!",
+	SpecWarnTrapP		= "Ловушка: Мстительные свежеватели!",
+	SpecWarnGosaEvent	= "Защитники Синдрагосы!"
 }
 
 L:SetOptionLocalization{
-	SpecWarnTrapL		= "Показывать спецпредупреждение для активации ловушки Заклятого стража",
-	SpecWarnTrapP		= "Показывать спецпредупреждение для активации ловушки Мстительных свежевателей",
-	SpecWarnGosaEvent	= "Показывать спецпредупреждение для активации защитников Синдрагосы"
+	SpecWarnTrapL		= "Спецпредупреждение о ловушке Заклятого стража",
+	SpecWarnTrapP		= "Спецпредупреждение о ловушке Мстительных свежевателей",
+	SpecWarnGosaEvent	= "Спецпредупреждение о защитниках Синдрагосы"
 }
 
 L:SetMiscLocalization{
@@ -1502,8 +1499,8 @@ L:SetTimerLocalization({
 })
 
 L:SetOptionLocalization({
-	WarnAdds		= "Показывать предупреждение о новых аддах",
-	TimerAdds		= "Отсчет времени до новых аддов",
+	WarnAdds		= "Предупреждение о новых аддах",
+	TimerAdds		= "Таймер до новых аддов",
 	warnCleaveArmor	= DBM_CORE_L.AUTO_ANNOUNCE_OPTIONS.spell:format(74367)
 })
 
@@ -1521,12 +1518,12 @@ L:SetGeneralLocalization({
 })
 
 L:SetWarningLocalization({
-	TwilightCutterCast	= "Применение заклинания Лезвие сумерек: 5 сек."
+	TwilightCutterCast	= "Лезвие сумерек: каст 5 сек."
 })
 
 L:SetOptionLocalization({
-	TwilightCutterCast		= "Показывать предупреждение о применении заклинания $spell:74769",
-	AnnounceAlternatePhase	= "Показывать предупреждения и таймеры для обоих миров"
+	TwilightCutterCast		= "Предупреждение о касте $spell:74769",
+	AnnounceAlternatePhase	= "Предупреждения и таймеры для обоих миров"
 })
 
 L:SetMiscLocalization({

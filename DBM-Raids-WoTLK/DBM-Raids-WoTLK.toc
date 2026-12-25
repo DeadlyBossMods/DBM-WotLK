@@ -27,7 +27,7 @@
 ## X-Curse-Project-ID: 43970
 ## X-WoWI-ID: 21522
 ## X-Wago-ID: WqKQg7Nx
-## Version: r354
+## Version: @project-version@
 
 localization.en.lua
 localization.tw.lua
@@ -108,4 +108,3 @@ VoA\Archavon.lua
 VoA\Emalon.lua
 VoA\Koralon.lua
 VoA\Toravon.lua
-
